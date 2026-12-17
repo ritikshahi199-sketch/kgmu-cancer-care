@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json({ limit: '50mb' }));
 app.use(express.urlencoded({ limit: '50mb', extended: true }));
 
-let users = [];
+let users = [{ id: 'admin-1', name: 'Super Admin', phone: '7237042741', email: 'admin@kgmu.com', password: 'Admin@123', role: 'Super Admin' }];
 let appointments = [];
 let reports = [];
 let prescriptions = [];
