@@ -1,7 +1,12 @@
 {
   "expo": {
+<<<<<<< HEAD
     "name": "kgmu-patient-app",
     "slug": "kgmu-patient-app",
+=======
+    "name": "patient-app",
+    "slug": "patient-app",
+>>>>>>> 44e43c56b02d473dad5470c3c83f2731bf050c87
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -19,6 +24,13 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+<<<<<<< HEAD
     }
+=======
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+>>>>>>> 44e43c56b02d473dad5470c3c83f2731bf050c87
   }
 }
