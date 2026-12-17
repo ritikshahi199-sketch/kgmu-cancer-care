@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+﻿<<<<<<< HEAD
 ﻿import React, { useState, useEffect } from 'react';
 =======
 ﻿import AdminInboxModal from './AdminInboxModal';
@@ -28,11 +28,7 @@ import { Ionicons } from '@expo/vector-icons';
 import * as ImagePicker from 'expo-image-picker';
 
 const { width } = Dimensions.get('window');
-const BACKEND_URL = Platform.select({
-  web: 'http://localhost:5000',
-  android: 'http://192.168.18.37:5000',
-  default: 'http://192.168.18.37:5000'
-});
+const BACKEND_URL = 'https://kgmu-backend.onrender.com';
 
 export default function App() {
   const [appRole, setAppRole] = useState('patient'); // 'patient' | 'doctor'
