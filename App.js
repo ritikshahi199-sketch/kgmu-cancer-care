@@ -10,7 +10,7 @@ import {
   Text,
   TextInput,
   TouchableOpacity,
-<<<<<<< HEAD
+
   ScrollView,
   StyleSheet,
   StatusBar,
