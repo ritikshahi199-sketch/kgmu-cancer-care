@@ -28,7 +28,7 @@ import { Ionicons } from '@expo/vector-icons';
 import * as ImagePicker from 'expo-image-picker';
 
 const { width } = Dimensions.get('window');
-const BACKEND_URL = 'https://kgmu-backend.onrender.com';
+const BACKEND_URL = 'https://kgmu-cancer-backend.onrender.com/';
 
 export default function App() {
   const [appRole, setAppRole] = useState('patient'); // 'patient' | 'doctor'
