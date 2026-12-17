@@ -1,16 +1,11 @@
-﻿<<<<<<< HEAD
 ﻿import React, { useState, useEffect } from 'react';
-=======
-﻿import AdminInboxModal from './AdminInboxModal';
-import React, { useState, useEffect } from "react";
->>>>>>> 44e43c56b02d473dad5470c3c83f2731bf050c87
+import AdminInboxModal from './AdminInboxModal';
 import {
   SafeAreaView,
   View,
   Text,
   TextInput,
   TouchableOpacity,
-
   ScrollView,
   StyleSheet,
   StatusBar,
